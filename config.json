@@ -1,0 +1,66 @@
+{
+  "usuario": "Erika0306",
+  "name": "Erika",
+  "location": "Colombia",
+  "headline": "Engineering Student | Future Software Developer",
+  "about": [
+    "I'm a Systems Engineering student and Software Programming Technician from Colombia 🇨🇴",
+    "I love building ideas from scratch and solving problems with logic and creativity.",
+    "Right now I'm exploring tech, designing, and improving as a developer every day."
+  ],
+  "stack": [
+    [
+      "python",
+      "Python"
+    ],
+    [
+      "html5",
+      "HTML"
+    ],
+    [
+      "css3",
+      "CSS"
+    ],
+    [
+      "javascript",
+      "JavaScript"
+    ],
+    [
+      "github",
+      "GitHub"
+    ]
+  ],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/erika-fernanda-caceres-77b5b32b3",
+    "Email": "mailto:erikafernanda0306@gmail.com"
+  },
+  "projects": [
+    {
+      "repo": "pomodoro",
+      "title": "Pomodoro",
+      "text": "25 minutes of focus, 5 of rest.",
+      "tech": "TypeScript",
+      "icon": "◷",
+      "demo": "https://pomodoro-erika0306.vercel.app/",
+      "cover": ""
+    },
+    {
+      "repo": "Cv-Brick-Breaker",
+      "title": "Brick Breaker",
+      "text": "A touchless arcade game played with hand gestures.",
+      "tech": "Python",
+      "icon": "✋",
+      "demo": "",
+      "cover": ""
+    },
+    {
+      "repo": "erika-bento-playground",
+      "title": "Bento Playground",
+      "text": "A fun bento-style web experiment.",
+      "tech": "HTML · CSS · JS",
+      "icon": "▦",
+      "demo": "",
+      "cover": ""
+    }
+  ]
+}
